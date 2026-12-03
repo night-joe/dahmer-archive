@@ -21,3 +21,12 @@ ehthumbs_vista.db
 *.tmp
 *.bak
 .last_synced_sha
+
+# Local-only notes, agent logs, trackers, planning drafts, archive, and review docs
+*.local.md
+.agents/
+notion_review_tracker/
+plan/
+archive/
+master_review.md
+commit_review_report.md
